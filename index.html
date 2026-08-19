@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bishnu Prasad Tripathy - Java Full Stack Developer Portfolio. Specializing in Java, Spring Boot, Hibernate, MySQL, REST APIs, and Responsive Web Development.">
+  <title>Bishnu Prasad Tripathy | Java Full Stack Developer</title>
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Background Effects -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-code">&lt;</span>BishnuPrasad <span class="brand-highlight">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light and dark theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="badge-status">
+            <span class="status-dot"></span> Available for Software Engineer / Java Roles
+          </div>
+          <h1 class="hero-greeting">Hi, I'm <span class="gradient-text">Bishnu Prasad Tripathy</span></h1>
+          <h2 class="hero-role">
+            <span class="static-prefix">I build </span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="cursor">&nbsp;</span>
+          </h2>
+          <p class="hero-description">
+            Passionate <strong>Java Full Stack Developer</strong> with hands-on experience building end-to-end web applications using <strong>Java, Spring Boot, Hibernate, JDBC, and MySQL</strong>. Focused on clean architecture, optimized database queries, and responsive web user interfaces.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-solid fa-envelope"></i> Get In Touch
+            </a>
+            <button onclick="window.print()" class="btn btn-outline">
+              <i class="fa-solid fa-file-arrow-down"></i> Print / Save Resume
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <span class="social-label">Connect:</span>
+            <a href="https://github.com/BishnuprasadTripathy" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/bishnu-prasad-tripathy-4a5069263" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <button onclick="copyToClipboard('vishnuprasadtripathy@gmail.com', 'Email copied!')" class="social-icon" aria-label="Copy Email">
+              <i class="fa-solid fa-envelope"></i>
+            </button>
+            <button onclick="copyToClipboard('+918260973370', 'Phone number copied!')" class="social-icon" aria-label="Copy Phone Number">
+              <i class="fa-solid fa-phone"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card glass-card">
+            <div class="avatar-inner">
+              <!-- Developer Code Card Graphic -->
+              <div class="code-window">
+                <div class="code-header">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                  <span class="code-title">Developer.java</span>
+                </div>
+                <pre class="code-body"><code><span class="token-keyword">public class</span> <span class="token-class">Developer</span> {
+  <span class="token-keyword">private String</span> name = <span class="token-string">"Bishnu Prasad"</span>;
+  <span class="token-keyword">private String</span> role = <span class="token-string">"Java Full Stack"</span>;
+  <span class="token-keyword">private String[]</span> stack = {
+    <span class="token-string">"Java"</span>, <span class="token-string">"Spring Boot"</span>,
+    <span class="token-string">"Hibernate"</span>, <span class="token-string">"MySQL"</span>,
+    <span class="token-string">"HTML/CSS/JS"</span>
+  };
+
+  <span class="token-keyword">public boolean</span> <span class="token-function">isReadyToContribute</span>() {
+    <span class="token-keyword">return true</span>;
+  }
+}</code></pre>
+              </div>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Java Programs</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-number">7.02</span>
+                <span class="stat-label">B.Tech CGPA</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-number">2+</span>
+                <span class="stat-label">Full Stack Apps</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Get To Know Me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card">
+            <i class="fa-solid fa-user-graduate about-icon"></i>
+            <h3>Background</h3>
+            <p>
+              Computer Science & Engineering graduate from <strong>GIET University, Gunupur (2021–2025)</strong> with a solid CGPA of <strong>7.02</strong>. Equipped with comprehensive technical training in full-stack Java development.
+            </p>
+          </div>
+
+          <div class="about-card glass-card">
+            <i class="fa-solid fa-layer-group about-icon"></i>
+            <h3>Full Stack Architecture</h3>
+            <p>
+              Experienced across the entire development stack — designing clean REST API endpoints in <strong>Spring Boot</strong>, mapping database schemas with <strong>Hibernate ORM / JDBC</strong>, and engineering responsive UI with <strong>HTML5, CSS3, & JavaScript</strong>.
+            </p>
+          </div>
+
+          <div class="about-card glass-card">
+            <i class="fa-solid fa-code-commit about-icon"></i>
+            <h3>Hands-on Practice</h3>
+            <p>
+              Sharpened core Java proficiency by writing over 100+ programs and developing multiple CRUD-based applications during internship training at <strong>Wipro TalentNext</strong>.
+            </p>
+          </div>
+
+          <div class="about-card glass-card">
+            <i class="fa-solid fa-chart-line about-icon"></i>
+            <h3>Continuous Learning</h3>
+            <p>
+              Actively expanding expertise in <strong>Data Structures & Algorithms</strong>, <strong>Microservices Architecture</strong>, and <strong>Docker containerization</strong> to build scalable enterprise solutions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">My Capabilities</span>
+          <h2 class="section-title">Technical Stack & Tools</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="skills-filter-container">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="backend">Backend & Languages</button>
+          <button class="filter-btn" data-filter="frontend">Frontend UI</button>
+          <button class="filter-btn" data-filter="database">Database</button>
+          <button class="filter-btn" data-filter="tools">Tools & Learning</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Java -->
+          <div class="skill-card glass-card" data-category="backend">
+            <div class="skill-header">
+              <i class="fa-brands fa-java skill-icon java-color"></i>
+              <div class="skill-title-wrap">
+                <h4>Java</h4>
+                <span class="skill-level">Core & OOP</span>
+              </div>
+            </div>
+            <p class="skill-desc">OOP principles, Collections Framework, Exception Handling, Multithreading basics.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+          </div>
+
+          <!-- Spring Boot -->
+          <div class="skill-card glass-card" data-category="backend">
+            <div class="skill-header">
+              <i class="fa-solid fa-leaf skill-icon spring-color"></i>
+              <div class="skill-title-wrap">
+                <h4>Spring & Spring Boot</h4>
+                <span class="skill-level">Framework</span>
+              </div>
+            </div>
+            <p class="skill-desc">Dependency Injection, REST API design, Annotations, Spring MVC architecture.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 82%;"></div></div>
+          </div>
+
+          <!-- Hibernate & JDBC -->
+          <div class="skill-card glass-card" data-category="backend">
+            <div class="skill-header">
+              <i class="fa-solid fa-database skill-icon hibernate-color"></i>
+              <div class="skill-title-wrap">
+                <h4>Hibernate ORM & JDBC</h4>
+                <span class="skill-level">Persistence</span>
+              </div>
+            </div>
+            <p class="skill-desc">Entity mapping, CRUD operations, HQL queries, connection management, raw SQL reduction.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+          </div>
+
+          <!-- SQL & MySQL -->
+          <div class="skill-card glass-card" data-category="database">
+            <div class="skill-header">
+              <i class="fa-solid fa-server skill-icon sql-color"></i>
+              <div class="skill-title-wrap">
+                <h4>MySQL & Relational DB</h4>
+                <span class="skill-level">Database</span>
+              </div>
+            </div>
+            <p class="skill-desc">Schema design, Joins, Subqueries, Stored Functions, Query Indexing & performance tuning.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+          </div>
+
+          <!-- HTML5 & CSS3 -->
+          <div class="skill-card glass-card" data-category="frontend">
+            <div class="skill-header">
+              <i class="fa-brands fa-html5 skill-icon html-color"></i>
+              <div class="skill-title-wrap">
+                <h4>HTML5 & CSS3</h4>
+                <span class="skill-level">Frontend</span>
+              </div>
+            </div>
+            <p class="skill-desc">Semantic HTML markup, Flexbox & CSS Grid responsive layouts, Keyframe animations, Glassmorphism.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="skill-card glass-card" data-category="frontend">
+            <div class="skill-header">
+              <i class="fa-brands fa-js skill-icon js-color"></i>
+              <div class="skill-title-wrap">
+                <h4>JavaScript (ES6+)</h4>
+                <span class="skill-level">Frontend</span>
+              </div>
+            </div>
+            <p class="skill-desc">DOM manipulation, Event handling, Promises, Async/Await, Fetch API, dynamic form validations.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 78%;"></div></div>
+          </div>
+
+          <!-- Servlets & JSP -->
+          <div class="skill-card glass-card" data-category="backend">
+            <div class="skill-header">
+              <i class="fa-solid fa-gears skill-icon servlet-color"></i>
+              <div class="skill-title-wrap">
+                <h4>Servlets & JSP</h4>
+                <span class="skill-level">Web Tech</span>
+              </div>
+            </div>
+            <p class="skill-desc">HTTP request handling, Session management, MVC controllers, dynamic JSP rendering.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+          </div>
+
+          <!-- Git & GitHub -->
+          <div class="skill-card glass-card" data-category="tools">
+            <div class="skill-header">
+              <i class="fa-brands fa-git-alt skill-icon git-color"></i>
+              <div class="skill-title-wrap">
+                <h4>Git & GitHub</h4>
+                <span class="skill-level">Version Control</span>
+              </div>
+            </div>
+            <p class="skill-desc">Branching strategies, repository management, commit history, pull requests.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 82%;"></div></div>
+          </div>
+
+          <!-- Tools (Maven, Postman, Eclipse, VS Code) -->
+          <div class="skill-card glass-card" data-category="tools">
+            <div class="skill-header">
+              <i class="fa-solid fa-screwdriver-wrench skill-icon tools-color"></i>
+              <div class="skill-title-wrap">
+                <h4>Dev Tools</h4>
+                <span class="skill-level">Workflow</span>
+              </div>
+            </div>
+            <p class="skill-desc">Apache Maven, Postman API testing, Eclipse IDE, VS Code, Agile fundamentals.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+          </div>
+
+          <!-- Strengthening Skills -->
+          <div class="skill-card glass-card" data-category="tools">
+            <div class="skill-header">
+              <i class="fa-solid fa-cubes-stacked skill-icon learning-color"></i>
+              <div class="skill-title-wrap">
+                <h4>Microservices & Docker</h4>
+                <span class="skill-level">Currently Strengthening</span>
+              </div>
+            </div>
+            <p class="skill-desc">Data Structures & Algorithms, Microservices architecture patterns, Docker basics.</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 65%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Projects Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Featured Work</span>
+          <h2 class="section-title">Key Projects</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Online Cab Booking System -->
+          <article class="project-card glass-card">
+            <div class="project-banner banner-cab">
+              <div class="project-badge">2025</div>
+              <i class="fa-solid fa-taxi project-banner-icon"></i>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Online Cab Booking System</h3>
+              <p class="project-summary">
+                Engineered a full-stack taxi booking platform supporting <strong>Customer, Driver, and Admin</strong> roles with secure role-based authentication and automated ride matching.
+              </p>
+              
+              <div class="project-tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">JDBC</span>
+                <span class="tech-tag">Servlets</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">HTML/CSS/JS</span>
+              </div>
+
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-check highlight-check"></i> Designed REST-style endpoints for ride requests, driver assignment, & status updates.</li>
+                <li><i class="fa-solid fa-check highlight-check"></i> Indexed MySQL queries for ride search & matching, cutting dispatch response times.</li>
+                <li><i class="fa-solid fa-check highlight-check"></i> Implemented multi-role authentication flow with session security.</li>
+              </ul>
+
+              <div class="project-footer">
+                <button class="btn btn-secondary btn-sm" onclick="openProjectModal('cab')">
+                  <i class="fa-solid fa-circle-info"></i> Deep Dive
+                </button>
+                <a href="https://github.com/BishnuprasadTripathy" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Hospital Management System -->
+          <article class="project-card glass-card">
+            <div class="project-banner banner-hospital">
+              <div class="project-badge">2026</div>
+              <i class="fa-solid fa-hospital-user project-banner-icon"></i>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Hospital Management System</h3>
+              <p class="project-summary">
+                Developed an end-to-end Healthcare Management platform handling patient records, doctor schedules, appointments, and billing operations.
+              </p>
+              
+              <div class="project-tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">Hibernate ORM</span>
+                <span class="tech-tag">JDBC</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">HTML/CSS/JS</span>
+              </div>
+
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-check highlight-check"></i> Implemented secure CRUD operations with Hibernate ORM, reducing boilerplate SQL.</li>
+                <li><i class="fa-solid fa-check highlight-check"></i> Delivered an intuitive responsive UI for appointment booking & record lookup.</li>
+                <li><i class="fa-solid fa-check highlight-check"></i> Automated doctor availability scheduling and instant billing receipt generation.</li>
+              </ul>
+
+              <div class="project-footer">
+                <button class="btn btn-secondary btn-sm" onclick="openProjectModal('hospital')">
+                  <i class="fa-solid fa-circle-info"></i> Deep Dive
+                </button>
+                <a href="https://github.com/BishnuprasadTripathy" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Practical Exposure</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item glass-card">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Sep 2024 – Oct 2024</div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Java Full Stack Intern</h3>
+              <h4 class="timeline-company">
+                <i class="fa-solid fa-building"></i> Wipro TalentNext
+              </h4>
+              <ul class="timeline-list">
+                <li>Practiced core Java concepts through solving <strong>100+ hands-on programming challenges</strong> focusing on data structures, loops, object-oriented principles, and collection frameworks.</li>
+                <li>Created <strong>2–3 full CRUD mini projects</strong> connecting backend Java logic and database queries with front-end HTML forms and JSP/HTML views.</li>
+                <li>Gained practical experience with Maven dependency management, servlet lifecycles, Postman API testing, and debugging.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Training -->
+    <section class="section cert-section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Continuous Growth</span>
+          <h2 class="section-title">Certifications & Credentials</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrap coursera-bg">
+              <i class="fa-solid fa-certificate"></i>
+            </div>
+            <div class="cert-info">
+              <h4>Java Programming Certification</h4>
+              <span class="cert-issuer">Coursera</span>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrap fcc-bg">
+              <i class="fa-brands fa-free-code-camp"></i>
+            </div>
+            <div class="cert-info">
+              <h4>Responsive Web Design</h4>
+              <span class="cert-issuer">freeCodeCamp</span>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrap yhills-bg">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="cert-info">
+              <h4>Web Development Training</h4>
+              <span class="cert-issuer">Yhills</span>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrap hackerrank-bg">
+              <i class="fa-brands fa-hackerrank"></i>
+            </div>
+            <div class="cert-info">
+              <h4>SQL (Basic) Certificate</h4>
+              <span class="cert-issuer">HackerRank</span>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrap salesforce-bg">
+              <i class="fa-brands fa-salesforce"></i>
+            </div>
+            <div class="cert-info">
+              <h4>Salesforce Developer Virtual Training</h4>
+              <span class="cert-issuer">Salesforce</span>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrap google-bg">
+              <i class="fa-brands fa-google"></i>
+            </div>
+            <div class="cert-info">
+              <h4>Google Cloud Skill Badges</h4>
+              <span class="cert-issuer">Google Cloud</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section edu-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Academic Foundation</span>
+          <h2 class="section-title">Education</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="edu-card glass-card">
+          <div class="edu-icon-wrap">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="edu-details">
+            <span class="edu-year">2021 – 2025</span>
+            <h3>B.Tech in Computer Science & Engineering</h3>
+            <h4 class="edu-institution">GIET University, Gunupur, Odisha</h4>
+            <div class="edu-score">
+              <span class="score-badge"><i class="fa-solid fa-star"></i> CGPA: 7.02</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customization Guide Section -->
+    <section class="section manual-section" id="manual-guide">
+      <div class="container">
+        <div class="manual-box glass-card">
+          <div class="manual-header">
+            <i class="fa-solid fa-sliders manual-icon"></i>
+            <div>
+              <h3>Portfolio Customization & Checklist</h3>
+              <p>Everything from your resume is fully integrated! Here are optional placeholders you can update manually anytime:</p>
+            </div>
+          </div>
+          <ul class="manual-list">
+            <li>
+              <i class="fa-solid fa-image"></i>
+              <strong>Profile Photo:</strong> Replace the code SVG window in <code>index.html</code> with your profile picture (e.g. <code>&lt;img src="profile.jpg" alt="Bishnu Prasad Tripathy"&gt;</code>).
+            </li>
+            <li>
+              <i class="fa-solid fa-link"></i>
+              <strong>Specific Project Repositories:</strong> Update the GitHub buttons in the Projects section to point directly to individual repositories (e.g. <code>https://github.com/BishnuprasadTripathy/cab-booking-system</code>).
+            </li>
+            <li>
+              <i class="fa-solid fa-file-pdf"></i>
+              <strong>Physical Resume PDF:</strong> Place your <code>Resume.pdf</code> file in this folder and change the button <code>href</code> to download it directly.
+            </li>
+            <li>
+              <i class="fa-solid fa-paper-plane"></i>
+              <strong>Contact Form Email Receiver:</strong> Add your Formspree/EmailJS endpoint to the contact form to receive visitor messages right in your inbox.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Info -->
+          <div class="contact-info-card glass-card">
+            <h3>Let's Connect</h3>
+            <p>I am actively seeking entry-level Software Engineer / Java Full Stack Developer roles. Feel free to reach out directly via email, phone, or LinkedIn!</p>
+
+            <div class="contact-methods">
+              <div class="contact-method-item">
+                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="method-details">
+                  <span class="method-label">Email</span>
+                  <a href="mailto:vishnuprasadtripathy@gmail.com" class="method-value">vishnuprasadtripathy@gmail.com</a>
+                </div>
+                <button onclick="copyToClipboard('vishnuprasadtripathy@gmail.com', 'Email address copied!')" class="copy-btn" title="Copy Email">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-method-item">
+                <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="method-details">
+                  <span class="method-label">Phone</span>
+                  <a href="tel:+918260973370" class="method-value">+91 8260973370</a>
+                </div>
+                <button onclick="copyToClipboard('+918260973370', 'Phone number copied!')" class="copy-btn" title="Copy Phone">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-method-item">
+                <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="method-details">
+                  <span class="method-label">Location</span>
+                  <span class="method-value">Berhampur, Odisha, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-social-links">
+              <a href="https://github.com/BishnuprasadTripathy" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/bishnu-prasad-tripathy-4a5069263" target="_blank" rel="noopener noreferrer" class="social-link-btn">
+                <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-card glass-card">
+            <h3>Send a Message</h3>
+            <form id="contact-form" onsubmit="handleFormSubmit(event)">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" required placeholder="John Doe">
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" required placeholder="john@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" required placeholder="Job Opportunity / Project Inquiry">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" required placeholder="Hi Bishnu, we loved your portfolio and would like to invite you for an interview..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Dialog Modal -->
+  <dialog id="project-modal" class="project-modal" closedby="any" aria-labelledby="modal-title">
+    <div class="modal-content glass-card">
+      <button class="modal-close-btn" onclick="closeProjectModal()" aria-label="Close dialog">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="modal-body">
+        <!-- Dynamically injected via script.js -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" class="toast">
+    <i class="fa-solid fa-circle-check toast-icon"></i>
+    <span id="toast-message">Message copied!</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 Bishnu Prasad Tripathy. Designed & Built with Java & Modern Web Tech.</p>
+      <a href="#hero" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
